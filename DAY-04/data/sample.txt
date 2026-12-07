@@ -1,0 +1,6 @@
+
+Python is a programming language used for building applications.
+RAG stands for Retrieval-Augmented Generation.
+Chunking divides long documents into smaller text sections.
+Embeddings represent text as numerical vectors.
+A vector database stores and searches vector representations.
