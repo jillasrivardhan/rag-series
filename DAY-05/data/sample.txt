@@ -1,0 +1,4 @@
+
+RAG stands for Retrieval-Augmented Generation.
+A RAG system retrieves relevant information from external documents.
+The retrieved information is passed to a language model as context.
