@@ -1,0 +1,3 @@
+langchain-text-splitters
+langchain-experimental 
+langchain-google-genai
