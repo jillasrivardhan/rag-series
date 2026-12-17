@@ -1,0 +1,34 @@
+
+Retrieval Augmented Generation (RAG)
+
+RAG stands for Retrieval Augmented Generation.
+It combines information retrieval with large language models.
+
+The RAG architecture has three major stages:
+1. Indexing
+2. Retrieval
+3. Generation
+
+Indexing:
+During indexing, documents are loaded, divided into smaller chunks,
+converted into embeddings, and stored in a vector database.
+
+Retrieval:
+When a user asks a question, the system converts the query
+into an embedding and searches for relevant document chunks.
+
+Generation:
+The retrieved information is provided to a language model.
+The language model uses this context to generate an answer.
+
+Embeddings:
+Embeddings are numerical representations of text.
+They help computers identify semantic similarities between sentences.
+
+Vector Databases:
+Vector databases store embeddings and associated document information.
+They support similarity search to retrieve relevant information.
+
+Chunking:
+Chunking divides large documents into smaller sections.
+Chunk size and overlap influence retrieval quality.
