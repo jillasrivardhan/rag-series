@@ -257,24 +257,7 @@ Follow this order when optimizing an existing application:
 7. **Test reliability:** Add retries, timeouts, fallback handling, and monitoring.
 8. **Evaluate again:** Compare against the original baseline using the same dataset.
 
-## 12. Hands-on Assignment
-
-Take an existing RAG project and apply the optimization techniques.
-
-- [ ] Measure the baseline response time.
-- [ ] Measure embedding, retrieval, and generation latency separately.
-- [ ] Experiment with chunk sizes and top-K values.
-- [ ] Implement caching for repeated queries or embeddings.
-- [ ] Use batching for document embedding generation.
-- [ ] Experiment with parallel dense and sparse retrieval.
-- [ ] Optimize the LLM model and output-token limit.
-- [ ] Implement streaming responses.
-- [ ] Add retry and timeout handling.
-- [ ] Track token usage and cache hit rate.
-- [ ] Compare answer quality using Day 15 evaluation metrics.
-- [ ] Document before-and-after performance results.
-
-## 13. Key Takeaways
+## 12. Key Takeaways
 
 After Day 18, you should understand:
 
@@ -288,8 +271,4 @@ After Day 18, you should understand:
 
 > **Measure first. Optimize the bottleneck. Evaluate again.**
 
-## Next: Day 19
 
-**Production-Ready RAG – Deployment, API Development, Authentication, Docker, and Monitoring.**
-
-The next lesson moves beyond experimentation and explores how to turn a RAG application into a deployable service that other users can access.
