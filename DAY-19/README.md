@@ -1,4 +1,4 @@
-# RAG Series – Day 20: Agentic RAG
+# RAG Series – Day 19: Agentic RAG
 
 > **Topic:** Query Routing, Tool Calling, Adaptive Retrieval, Self-Correction, and Intelligent RAG Workflows
 
@@ -341,24 +341,7 @@ In addition to the Day 15 RAG evaluation metrics, track:
 
 Retrieved documents and external webpages may contain malicious instructions. Treat retrieved content as untrusted data, not instructions that override system instructions. Limit tool permissions and validate actions before execution.
 
-## 12. Hands-on Assignment
-
-Build a small Agentic RAG application using LangGraph and an existing ChromaDB + Ollama project.
-
-- [ ] Understand the difference between Traditional RAG and Agentic RAG.
-- [ ] Create a LangGraph state for the RAG application.
-- [ ] Implement a document retrieval tool.
-- [ ] Create a query routing mechanism.
-- [ ] Add a document relevance grading node.
-- [ ] Implement query rewriting when retrieval fails.
-- [ ] Add a maximum retry limit.
-- [ ] Implement a generation node.
-- [ ] Add a second knowledge source, such as web search.
-- [ ] Track tool calls and agent decisions.
-- [ ] Test questions that require multiple retrieval steps.
-- [ ] Evaluate retrieval quality and final answer faithfulness.
-
-## 13. Important Concepts to Remember
+## 12. Important Concepts to Remember
 
 | Concept | Meaning |
 |---|---|
@@ -372,7 +355,7 @@ Build a small Agentic RAG application using LangGraph and an existing ChromaDB +
 
 ## Key Takeaways
 
-After Day 20, you should be able to:
+After Day 19, you should be able to:
 
 - Explain how Agentic RAG differs from Traditional RAG.
 - Understand how agents use tools.
@@ -387,8 +370,3 @@ After Day 20, you should be able to:
 
 **The goal isn't simply to make RAG more complicated. It's to make retrieval more intelligent.**
 
-## Next: Day 21
-
-**Advanced Agentic RAG – Multi-Agent RAG, Agent Collaboration, Planning, Reflection, and Human-in-the-Loop.**
-
-We'll explore how multiple specialized agents can work together—for example, a research agent gathering information, a retrieval agent searching the knowledge base, an evaluation agent checking evidence, and a writing agent preparing the final report.
