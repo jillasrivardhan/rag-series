@@ -3,7 +3,7 @@ from langchain_ollama import ChatOllama, OllamaEmbeddings
 from langchain_chroma import Chroma
 
 llm = ChatOllama(
-    model="gemma3:1b",
+    model="qwen2.5:3b",
     temperature=0
 )
 
